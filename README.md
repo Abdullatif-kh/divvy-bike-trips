@@ -14,7 +14,7 @@ A reference for anyone researching Divvy data: every step is a notebook cell wit
 
 This started as the group project of the course *CIT 3410, Data Scalability and Analytics* at the Islamic University of Madinah. The brief: pick a public dataset of 10,000 to 1,000,000 rows, store it in HDFS, process it with Spark, train a model with Spark MLlib, run a graph algorithm, and explain the results.
 
-The course report had to stay short, so it simplified some explanations and left a few details out. This repository is the longer version: the full notebook with its outputs, every command and configuration file, and the reasoning behind each step. Divvy is still running and still publishing data, so I kept it as a reference for anyone who wants to start from a working, documented example.
+The course report had to stay short, so it simplified some explanations and left a few details out. The report itself is included, with names and personal details removed: [PDF](report/Divvy-Bike-Trips-Report.pdf) or [Word, editable](report/Divvy-Bike-Trips-Report.docx). This repository is the longer version: the full notebook with its outputs, every command and configuration file, and the reasoning behind each step. Divvy is still running and still publishing data, so I kept it as a reference for anyone who wants to start from a working, documented example.
 
 ## The data
 
@@ -53,6 +53,7 @@ notebook/      Divvy_Project.ipynb: Spark Core, Spark ML and the graph, with all
 models/        the two trained Spark ML pipelines (first and tuned)
 graph/         station graph export, the OpenStreetMap map and the district map
 analysis/      extra analysis: holidays, weather, commuters, tourists, a day on the map
+report/        the course report (PDF and Word)
 figures/       every chart and map shown in this README
 ```
 
