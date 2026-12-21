@@ -1,4 +1,4 @@
-"""Shared helpers for the presentation maps (OpenStreetMap tiles are downloaded once into graph/tiles)."""
+"""Shared helpers for the extra maps (OpenStreetMap tiles are downloaded once into graph/tiles)."""
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 import os, math

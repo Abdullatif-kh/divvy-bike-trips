@@ -1,4 +1,4 @@
-"""Presentation visuals on the Chicago map: before/after, tourists vs commuters, commuter tide."""
+"""Extra visuals on the Chicago map: before/after, tourists vs commuters, commuter tide."""
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 import os, sys

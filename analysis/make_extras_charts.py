@@ -1,4 +1,4 @@
-"""Presentation charts: holiday test, July calendar, Hyde Park July vs October."""
+"""Extra charts: holiday test, July calendar, Hyde Park July vs October."""
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 import os
