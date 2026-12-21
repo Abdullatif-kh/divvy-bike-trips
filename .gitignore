@@ -1,0 +1,31 @@
+# AI assistant files
+CLAUDE.md
+AGENTS.md
+.claude/
+.cursor/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data: download it with data/get_data.py (see the README for the licence)
+data/raw/
+data/Divvy_Trips_2019_07.csv
+data/Divvy_Stations.csv
+
+# Local caches
+graph/tiles/
+graph/ckpt/
+spark-warehouse/
+metastore_db/
+derby.log
+.env
+.env.*
