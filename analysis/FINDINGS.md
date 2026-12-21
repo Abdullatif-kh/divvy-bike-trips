@@ -1,8 +1,8 @@
-# Fun facts and extra analysis for the presentation (checked with Python)
+# Extra analysis: what the data says about the city (checked with Python)
 
-Data: Divvy July 2019 (557,048 clean trips). October 2019 (Divvy Q4 file) is used only for the university question. Weather: Open-Meteo daily archive for Chicago. Every number below comes from our data, and the real events are checked on the internet (links at the end). Scripts: `prep.py`, `make_extras_maps.py`, `make_extras_charts.py`, `make_gif.py` in this folder.
+Data: Divvy July 2019 (557,048 clean trips). October 2019 (Divvy Q4 file) is used only for the university question. Weather: Open-Meteo daily archive for Chicago. Every number below comes from our data, and the real events are checked on the internet (links at the end). Scripts: `prep.py`, `make_extras_maps.py`, `make_extras_charts.py`, `make_gif.py` in this folder; the pictures are written to `figures/analysis/`. The October table is stored in `july_vs_october.csv` and the weather in `weather_july2019.csv`.
 
-## Pictures (folder `out/`)
+## Pictures (folder `figures/analysis/`)
 | File | What it shows |
 |---|---|
 | `01_Before_After_Chicago.png` | The same graph without a map (only longitude and latitude) and on the real map of Chicago |
@@ -11,9 +11,9 @@ Data: Divvy July 2019 (557,048 clean trips). October 2019 (Divvy Q4 file) is use
 | `04_Holiday_Test.png` | July 4 against normal Thursdays for 5 kinds of area |
 | `05_July_Calendar.png` | Every day of July with trips, rain, heat and events |
 | `06_HydePark_July_vs_October.png` | The University of Chicago question (students) |
-| `07_A_Day_in_Chicago.gif` | 24 hours on the map (use it in PowerPoint, it plays by itself) |
+| `07_A_Day_in_Chicago.gif` | 24 hours on the map (plays by itself) |
 
-## Facts (pick 4 to 6)
+## Findings
 
 1. **The holiday test shows what every place is for.** On July 4 (a Thursday holiday), compared with the other 3 Thursdays: downtown offices and train stations lose 83% of their trips (176 against 1,021). Hyde Park (University of Chicago area) does not change at all (333 against 333). The north side lakefront gets 33% more, Navy Pier 87% more (668 against 357) and the Museum Campus (Shedd, Adler) 106% more (420 against 204).
 
