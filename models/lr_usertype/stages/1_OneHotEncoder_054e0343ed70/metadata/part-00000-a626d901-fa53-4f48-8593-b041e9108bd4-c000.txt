@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1794509857809,"sparkVersion":"4.0.3","uid":"OneHotEncoder_054e0343ed70","paramMap":{"outputCols":["gender_vec","station_vec"],"inputCols":["gender_idx","station_idx"]},"defaultParamMap":{"handleInvalid":"error","outputCol":"OneHotEncoder_054e0343ed70__output","dropLast":true}}
